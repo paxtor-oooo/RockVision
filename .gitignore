@@ -1,0 +1,13 @@
+.vscode/
+.idea/
+build/
+build-release/
+build-debug/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.log
+*.csv
+*.flv
+pool_test
+config/local.conf
